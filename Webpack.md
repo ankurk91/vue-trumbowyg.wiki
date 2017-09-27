@@ -1,6 +1,6 @@
 ### How to configure webpack
 
-** Install file-loader**
+**Install file-loader**
 ```
 npm install file-loader
 ```
