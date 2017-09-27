@@ -4,6 +4,15 @@
 ```js
 module.exports = {
  // your existing config may go here
+module: {
+    rules: [
+      {
+        test: /\.(woff|woff2|eot|ttf|svg)(\?.*$|$)/,
+        loader: 'file-loader?name=[name].[ext]?[hash]',
+      }
+
+    ]
+  },
   plugins: [
     new webpack.ProvidePlugin({
       Vue: 'vue',
