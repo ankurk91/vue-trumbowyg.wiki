@@ -10,7 +10,7 @@ npm install vue-trumbowyg --save
 # Yarn
 yarn add vue-trumbowyg
 ```
-**Configure `webpack.mix.config.js`**
+**Configure `webpack.mix.js`**
 ```js
 mix.autoload({
     'jquery': ['$', 'window.jQuery', 'jQuery'],
