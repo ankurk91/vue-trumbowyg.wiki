@@ -1,4 +1,4 @@
-## How to use this package in Laravel Mix
+## How to use `vue-trumbowyg` in Laravel Mix
 
 Note: I assume that you have [Laravel Mix](https://github.com/JeffreyWay/laravel-mix) preinstalled.
 
