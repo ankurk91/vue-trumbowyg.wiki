@@ -16,7 +16,7 @@ module: {
       }
 
     ]
-  },
+},
   plugins: [
     new webpack.ProvidePlugin({
       Vue: 'vue',
