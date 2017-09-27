@@ -1,5 +1,9 @@
 ### How to configure webpack
 
+** Install file-loader**
+```
+npm install file-loader
+```
 **Configure `webpack.config.js`**
 ```js
 module.exports = {
