@@ -19,7 +19,7 @@ module: {
 },
   plugins: [
     new webpack.ProvidePlugin({
-      Vue: 'vue',
+       Vue: ['vue/dist/vue.esm.js', 'default'],
       jQuery: 'jquery',
       $: 'jquery',
       'window.jQuery': 'jquery',
@@ -28,4 +28,4 @@ module: {
 };
 ```
 
-_webpack 3.5_
+_webpack 3.8_
