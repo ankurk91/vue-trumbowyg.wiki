@@ -28,4 +28,4 @@ module: {
 };
 ```
 
-_webpack 3.8_
+_webpack v3.9_
