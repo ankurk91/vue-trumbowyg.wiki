@@ -51,4 +51,4 @@ mix.autoload({
 npm run dev
 ```
 
-_Laravel Mix v1.4.5_
+_Laravel Mix v1.x_
