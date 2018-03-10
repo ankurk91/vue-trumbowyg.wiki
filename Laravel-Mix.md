@@ -51,4 +51,14 @@ mix.autoload({
 npm run dev
 ```
 
-_Laravel Mix v1.x_
+### Missing icons
+* Try to disable image minification
+```js
+// webpack.mix.js
+mix.options({
+  imgLoaderOptions: {
+    enabled: false
+  },
+});
+```
+_Laravel Mix v1.x || v2.x_
