@@ -61,4 +61,3 @@ mix.options({
   },
 });
 ```
-_Laravel Mix v1.x || v2.x_
