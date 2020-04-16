@@ -2,14 +2,6 @@
 
 Note: I assume that you have [Laravel Mix](https://github.com/JeffreyWay/laravel-mix) preinstalled.
 
-**Install this package**
-```
-# npm
-npm install vue-trumbowyg --save
-
-# Yarn
-yarn add vue-trumbowyg
-```
 **Configure `webpack.mix.js`**
 ```js
 const webpack = require('webpack');
