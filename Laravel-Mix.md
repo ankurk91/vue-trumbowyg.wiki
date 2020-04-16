@@ -12,44 +12,30 @@ yarn add vue-trumbowyg
 ```
 **Configure `webpack.mix.js`**
 ```js
-mix.autoload({
-    'jquery': ['$', 'window.jQuery', 'jQuery'],
-    'vue': ['Vue','window.Vue'],   
-  })
-```
+const webpack = require('webpack');
+const jQueryPath = 'jquery/dist/jquery.js';
 
-**Import this package in your vue component**
-```html
-<!-- Example.vue -->
-<template>
-  <div>
-    <trumbowyg v-model="content"></trumbowyg>
-  </div>
-</template>
+// You mix config may go here
 
-<script>  
-  // Import this component
-  import trumbowyg from 'vue-trumbowyg';
-  
-  // Import editor css
-  import 'trumbowyg/dist/ui/trumbowyg.css';
-   
-  export default {    
-    data () {
-      return {
-        content: '',       
+mix.webpackConfig({
+  module: {
+    resolve: {
+      alias: {
+        'jquery$': jQueryPath,
       }
     },
-    components: {
-      trumbowyg
-    }
-  }
-</script>
+  },
+  plugins: [
+    new webpack.ProvidePlugin({
+      Vue: ['vue/dist/vue.esm.js', 'default'],
+      jQuery: jQueryPath,
+      $: jQueryPath,
+      'window.jQuery': jQueryPath,
+    }),
+  ],
+});
 ```
-**Build**
-```
-npm run dev
-```
+
 
 ### Missing icons
 * Try to disable image minification
