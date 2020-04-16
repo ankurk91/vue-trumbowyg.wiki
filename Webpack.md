@@ -6,6 +6,9 @@ npm install file-loader
 ```
 **Configure `webpack.config.js`**
 ```js
+import webpack from "webpack";
+import webpack from "webpack";
+
 module.exports = {
  // your existing config may go here
 module: {
@@ -19,7 +22,7 @@ module: {
 },
   plugins: [
     new webpack.ProvidePlugin({
-       Vue: ['vue/dist/vue.esm.js', 'default'],
+      Vue: ['vue/dist/vue.esm.js', 'default'],
       jQuery: 'jquery',
       $: 'jquery',
       'window.jQuery': 'jquery',
