@@ -8,23 +8,28 @@ npm install file-loader
 ```js
 import webpack from "webpack";
 
+const jQueryPath = 'jquery/dist/jquery.js';
+
 module.exports = {
- // your existing config may go here
-module: {
+  module: {
+    resolve: {
+      alias: {
+        'jquery$': jQueryPath,
+      }
+    },
     rules: [
       {
         test: /\.(woff|woff2|eot|ttf|svg)(\?.*$|$)/,
         loader: 'file-loader?name=[name].[ext]?[hash]',
       }
-
     ]
-},
+  },
   plugins: [
     new webpack.ProvidePlugin({
       Vue: ['vue/dist/vue.esm.js', 'default'],
-      jQuery: 'jquery',
-      $: 'jquery',
-      'window.jQuery': 'jquery',
+      jQuery: jQueryPath,
+      $: jQueryPath,
+      'window.jQuery': jQueryPath,
     }),
   ],
 };
