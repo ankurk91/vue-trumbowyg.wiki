@@ -7,7 +7,6 @@ npm install file-loader
 **Configure `webpack.config.js`**
 ```js
 import webpack from "webpack";
-import webpack from "webpack";
 
 module.exports = {
  // your existing config may go here
