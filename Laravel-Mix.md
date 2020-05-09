@@ -29,7 +29,7 @@ mix.webpackConfig({
 ```
 
 
-### Missing icons
+### Missing icons?
 * Try to disable image minification
 ```js
 // webpack.mix.js
