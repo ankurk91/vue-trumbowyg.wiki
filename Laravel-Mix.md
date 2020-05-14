@@ -5,22 +5,22 @@ Note: I assume that you have [Laravel Mix](https://github.com/JeffreyWay/laravel
 **Configure `webpack.mix.js`**
 ```js
 const webpack = require('webpack');
-const jQueryPath = 'jquery/dist/jquery.js';
+const path = require('path');
 
 // You mix config may go here
 
 mix.webpackConfig({
   resolve: {
     alias: {
-      'jquery$': jQueryPath,
+      'jquery$': path.resolve(path.join(__dirname, 'node_modules', 'jquery')),
     }
   },
   plugins: [
     new webpack.ProvidePlugin({
       Vue: ['vue/dist/vue.esm.js', 'default'],
-      jQuery: jQueryPath,
-      $: jQueryPath,
-      'window.jQuery': jQueryPath,
+      jQuery: 'jquery',
+      $: 'jquery',
+      'window.jQuery': 'jquery',
     }),
   ],
 });
