@@ -10,12 +10,10 @@ const jQueryPath = 'jquery/dist/jquery.js';
 // You mix config may go here
 
 mix.webpackConfig({
-  module: {
-    resolve: {
-      alias: {
-        'jquery$': jQueryPath,
-      }
-    },
+  resolve: {
+    alias: {
+      'jquery$': jQueryPath,
+    }
   },
   plugins: [
     new webpack.ProvidePlugin({
