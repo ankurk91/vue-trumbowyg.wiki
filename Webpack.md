@@ -11,12 +11,12 @@ import webpack from "webpack";
 const jQueryPath = 'jquery/dist/jquery.js';
 
 module.exports = {
-  module: {
-    resolve: {
+  resolve: {
       alias: {
         'jquery$': jQueryPath,
       }
-    },
+   },  
+  module: {
     rules: [
       {
         test: /\.(woff|woff2|eot|ttf|svg)(\?.*$|$)/,
@@ -35,4 +35,4 @@ module.exports = {
 };
 ```
 
-_webpack v3.x || v4.x_
+_webpack v4.x_
