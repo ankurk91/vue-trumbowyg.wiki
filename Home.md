@@ -1,5 +1,5 @@
-Welcome to the vue-trumbowyg wiki!
+The docs has been moved to repo.
 
-### Setup guides
-* [Laravel Mix](https://github.com/ankurk91/vue-trumbowyg/wiki/Laravel-Mix)
-* [Webpack](https://github.com/ankurk91/vue-trumbowyg/wiki/Webpack) 
+[https://github.com/ankurk91/vue-trumbowyg](https://github.com/ankurk91/vue-trumbowyg)
+
+

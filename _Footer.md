@@ -1,1 +1,0 @@
-https://github.com/ankurk91/vue-trumbowyg
